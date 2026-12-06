@@ -63,3 +63,6 @@ Upcoming internship at KBOCC, where I'll have opportunities to explore research 
 <p align="center">
   <sub>“Building bright possibilities for community wellness—one project (and cat cuddle) at a time.” — Sky Sweet</sub>
 </p>
+
+
+I had Claude help make it look pretty or at least better and I learn some new tricks! :)
