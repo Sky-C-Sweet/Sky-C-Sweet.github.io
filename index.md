@@ -52,7 +52,7 @@ Psychology-related studies and continued academic development.
 Summer internship experience focused on victim services, community resources, and advocacy.
 
 ### Health Sciences Research & Technology
-Upcoming internship at KBOCC, where I'll have opportunities to explore research and emerging technologies.
+Internship at KBOCC, where I'll have opportunities to explore research and emerging technologies.
 
 ---
 
@@ -65,4 +65,6 @@ Upcoming internship at KBOCC, where I'll have opportunities to explore research 
 </p>
 
 
-I had Claude help make it look pretty or at least better and I learn some new tricks! :)
+<p align="center">
+  <sub>I had Claude help me make this look better, and I learned some new tricks along the way! </sub>
+</p>
